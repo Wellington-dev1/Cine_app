@@ -10,10 +10,10 @@ function Footer() {
     <Container>
         <FooterInfor>
 
-            <a href='https://www.linkedin.com/in/wellingtonqeiroz/' target="_blank">
+            <a href='https://www.linkedin.com/in/wellyngton-silva-488276342/' target="_blank">
               <img src={iconsLinkedin} alt='icons do linkedin para ir pro meu linkedin' />
             </a>
-            <a href='https://github.com/wellington-dev' target="_blank">
+            <a href='https://github.com/wellington-dev1' target="_blank">
               <img src={iconsGithub}  alt='icons do github para ir pro meu github'/>
             </a>   
         </FooterInfor>
